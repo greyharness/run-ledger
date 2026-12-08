@@ -1,0 +1,13 @@
+name: ledger
+on:
+  push:
+    paths: ["runs/**"]
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Summarise the newest run
+        run: python3 report.py >> "$GITHUB_STEP_SUMMARY"
+      - name: Fail if the app failed
+        run: python3 report.py --gate

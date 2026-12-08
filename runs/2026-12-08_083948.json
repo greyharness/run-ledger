@@ -1,0 +1,42 @@
+{
+ "time": "2026-12-08 08:39:48",
+ "minutes": 5.8,
+ "results": [
+  {
+   "env": "env-1",
+   "flow": "boot",
+   "verdict": "PASS",
+   "seconds": null
+  },
+  {
+   "env": "env-1",
+   "flow": "nav",
+   "verdict": "UNKNOWN",
+   "seconds": null
+  },
+  {
+   "env": "env-1",
+   "flow": "run-a",
+   "verdict": "PASS",
+   "seconds": null
+  },
+  {
+   "env": "env-1",
+   "flow": "run-b",
+   "verdict": "PASS",
+   "seconds": null
+  },
+  {
+   "env": "env-1",
+   "flow": "run-c",
+   "verdict": "APP",
+   "seconds": null
+  },
+  {
+   "env": "env-1",
+   "flow": "tidy",
+   "verdict": "UNKNOWN",
+   "seconds": null
+  }
+ ]
+}
