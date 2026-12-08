@@ -1,0 +1,150 @@
+{
+ "time": "2026-12-08 10:58:56",
+ "minutes": 16.5,
+ "results": [
+  {
+   "env": "env-2",
+   "flow": "boot",
+   "verdict": "PASS",
+   "seconds": null
+  },
+  {
+   "env": "env-2",
+   "flow": "nav",
+   "verdict": "APP",
+   "seconds": 65
+  },
+  {
+   "env": "env-2",
+   "flow": "run-a",
+   "verdict": "TEST SETUP",
+   "seconds": 32
+  },
+  {
+   "env": "env-2",
+   "flow": "run-b",
+   "verdict": "TEST SETUP",
+   "seconds": 31
+  },
+  {
+   "env": "env-2",
+   "flow": "run-c",
+   "verdict": "PASS",
+   "seconds": 69
+  },
+  {
+   "env": "env-2",
+   "flow": "run-d",
+   "verdict": "PASS",
+   "seconds": 13
+  },
+  {
+   "env": "env-2",
+   "flow": "run-e",
+   "verdict": "PASS",
+   "seconds": 33
+  },
+  {
+   "env": "env-2",
+   "flow": "run-f",
+   "verdict": "PASS",
+   "seconds": 73
+  },
+  {
+   "env": "env-2",
+   "flow": "run-g",
+   "verdict": "TEST SETUP",
+   "seconds": 33
+  },
+  {
+   "env": "env-2",
+   "flow": "run-h",
+   "verdict": "APP",
+   "seconds": 16
+  },
+  {
+   "env": "env-2",
+   "flow": "run-j",
+   "verdict": "PASS",
+   "seconds": 18
+  },
+  {
+   "env": "env-2",
+   "flow": "tidy",
+   "verdict": "PASS",
+   "seconds": 7
+  },
+  {
+   "env": "env-3",
+   "flow": "boot",
+   "verdict": "PASS",
+   "seconds": null
+  },
+  {
+   "env": "env-3",
+   "flow": "nav",
+   "verdict": "APP",
+   "seconds": 65
+  },
+  {
+   "env": "env-3",
+   "flow": "run-a",
+   "verdict": "TEST SETUP",
+   "seconds": 9
+  },
+  {
+   "env": "env-3",
+   "flow": "run-b",
+   "verdict": "TEST SETUP",
+   "seconds": 31
+  },
+  {
+   "env": "env-3",
+   "flow": "run-c",
+   "verdict": "PASS",
+   "seconds": 67
+  },
+  {
+   "env": "env-3",
+   "flow": "run-d",
+   "verdict": "PASS",
+   "seconds": 12
+  },
+  {
+   "env": "env-3",
+   "flow": "run-e",
+   "verdict": "PASS",
+   "seconds": 33
+  },
+  {
+   "env": "env-3",
+   "flow": "run-f",
+   "verdict": "PASS",
+   "seconds": 73
+  },
+  {
+   "env": "env-3",
+   "flow": "run-g",
+   "verdict": "TEST SETUP",
+   "seconds": 33
+  },
+  {
+   "env": "env-3",
+   "flow": "run-h",
+   "verdict": "APP",
+   "seconds": 16
+  },
+  {
+   "env": "env-3",
+   "flow": "run-j",
+   "verdict": "PASS",
+   "seconds": 18
+  },
+  {
+   "env": "env-3",
+   "flow": "tidy",
+   "verdict": "PASS",
+   "seconds": 7
+  }
+ ]
+}
