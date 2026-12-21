@@ -1,0 +1,228 @@
+{
+ "time": "2026-12-21 07:12:11",
+ "minutes": 35.8,
+ "results": [
+  {
+   "env": "env-1",
+   "flow": "boot",
+   "verdict": "PASS",
+   "seconds": null
+  },
+  {
+   "env": "env-1",
+   "flow": "nav",
+   "verdict": "PASS",
+   "seconds": 90
+  },
+  {
+   "env": "env-1",
+   "flow": "run-a",
+   "verdict": "PASS",
+   "seconds": 69
+  },
+  {
+   "env": "env-1",
+   "flow": "run-b",
+   "verdict": "PASS",
+   "seconds": 99
+  },
+  {
+   "env": "env-1",
+   "flow": "run-c",
+   "verdict": "PASS",
+   "seconds": 69
+  },
+  {
+   "env": "env-1",
+   "flow": "run-d",
+   "verdict": "PASS",
+   "seconds": 13
+  },
+  {
+   "env": "env-1",
+   "flow": "run-e",
+   "verdict": "PASS",
+   "seconds": 31
+  },
+  {
+   "env": "env-1",
+   "flow": "run-f",
+   "verdict": "PASS",
+   "seconds": 73
+  },
+  {
+   "env": "env-1",
+   "flow": "run-g",
+   "verdict": "PASS",
+   "seconds": 69
+  },
+  {
+   "env": "env-1",
+   "flow": "run-h",
+   "verdict": "PASS",
+   "seconds": 23
+  },
+  {
+   "env": "env-1",
+   "flow": "run-i",
+   "verdict": "PASS",
+   "seconds": 18
+  },
+  {
+   "env": "env-1",
+   "flow": "run-j",
+   "verdict": "PASS",
+   "seconds": 18
+  },
+  {
+   "env": "env-1",
+   "flow": "tidy",
+   "verdict": "PASS",
+   "seconds": 52
+  },
+  {
+   "env": "env-2",
+   "flow": "boot",
+   "verdict": "PASS",
+   "seconds": null
+  },
+  {
+   "env": "env-2",
+   "flow": "nav",
+   "verdict": "PASS",
+   "seconds": 53
+  },
+  {
+   "env": "env-2",
+   "flow": "run-a",
+   "verdict": "PASS",
+   "seconds": 58
+  },
+  {
+   "env": "env-2",
+   "flow": "run-b",
+   "verdict": "APP",
+   "seconds": 86
+  },
+  {
+   "env": "env-2",
+   "flow": "run-c",
+   "verdict": "PASS",
+   "seconds": 71
+  },
+  {
+   "env": "env-2",
+   "flow": "run-d",
+   "verdict": "PASS",
+   "seconds": 13
+  },
+  {
+   "env": "env-2",
+   "flow": "run-e",
+   "verdict": "PASS",
+   "seconds": 33
+  },
+  {
+   "env": "env-2",
+   "flow": "run-f",
+   "verdict": "PASS",
+   "seconds": 73
+  },
+  {
+   "env": "env-2",
+   "flow": "run-g",
+   "verdict": "PASS",
+   "seconds": 52
+  },
+  {
+   "env": "env-2",
+   "flow": "run-h",
+   "verdict": "PASS",
+   "seconds": 24
+  },
+  {
+   "env": "env-2",
+   "flow": "run-j",
+   "verdict": "PASS",
+   "seconds": 18
+  },
+  {
+   "env": "env-2",
+   "flow": "tidy",
+   "verdict": "PASS",
+   "seconds": 71
+  },
+  {
+   "env": "env-3",
+   "flow": "boot",
+   "verdict": "PASS",
+   "seconds": null
+  },
+  {
+   "env": "env-3",
+   "flow": "nav",
+   "verdict": "PASS",
+   "seconds": 51
+  },
+  {
+   "env": "env-3",
+   "flow": "run-a",
+   "verdict": "PASS",
+   "seconds": 59
+  },
+  {
+   "env": "env-3",
+   "flow": "run-b",
+   "verdict": "APP",
+   "seconds": 88
+  },
+  {
+   "env": "env-3",
+   "flow": "run-c",
+   "verdict": "PASS",
+   "seconds": 69
+  },
+  {
+   "env": "env-3",
+   "flow": "run-d",
+   "verdict": "PASS",
+   "seconds": 14
+  },
+  {
+   "env": "env-3",
+   "flow": "run-e",
+   "verdict": "PASS",
+   "seconds": 35
+  },
+  {
+   "env": "env-3",
+   "flow": "run-f",
+   "verdict": "PASS",
+   "seconds": 76
+  },
+  {
+   "env": "env-3",
+   "flow": "run-g",
+   "verdict": "PASS",
+   "seconds": 52
+  },
+  {
+   "env": "env-3",
+   "flow": "run-h",
+   "verdict": "PASS",
+   "seconds": 26
+  },
+  {
+   "env": "env-3",
+   "flow": "run-j",
+   "verdict": "PASS",
+   "seconds": 20
+  },
+  {
+   "env": "env-3",
+   "flow": "tidy",
+   "verdict": "PASS",
+   "seconds": 72
+  }
+ ]
+}
