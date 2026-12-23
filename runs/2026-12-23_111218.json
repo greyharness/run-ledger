@@ -1,0 +1,18 @@
+{
+ "time": "2026-12-23 11:12:18",
+ "minutes": 5.8,
+ "results": [
+  {
+   "env": "env-3",
+   "flow": "boot",
+   "verdict": "PASS",
+   "seconds": null
+  },
+  {
+   "env": "env-3",
+   "flow": "tidy",
+   "verdict": "PASS",
+   "seconds": 212
+  }
+ ]
+}
