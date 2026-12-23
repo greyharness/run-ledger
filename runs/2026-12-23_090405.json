@@ -1,0 +1,30 @@
+{
+ "time": "2026-12-23 09:04:05",
+ "minutes": 17.4,
+ "results": [
+  {
+   "env": "env-3",
+   "flow": "boot",
+   "verdict": "PASS",
+   "seconds": null
+  },
+  {
+   "env": "env-3",
+   "flow": "run-c",
+   "verdict": "MISSING ID",
+   "seconds": 129
+  },
+  {
+   "env": "env-3",
+   "flow": "run-f",
+   "verdict": "APP",
+   "seconds": 178
+  },
+  {
+   "env": "env-3",
+   "flow": "tidy",
+   "verdict": "APP",
+   "seconds": 484
+  }
+ ]
+}
