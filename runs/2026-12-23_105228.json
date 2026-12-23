@@ -1,0 +1,84 @@
+{
+ "time": "2026-12-23 10:52:28",
+ "minutes": 11.0,
+ "results": [
+  {
+   "env": "env-1",
+   "flow": "boot",
+   "verdict": "PASS",
+   "seconds": null
+  },
+  {
+   "env": "env-1",
+   "flow": "nav",
+   "verdict": "PASS",
+   "seconds": 108
+  },
+  {
+   "env": "env-1",
+   "flow": "run-a",
+   "verdict": "TEST SETUP",
+   "seconds": 9
+  },
+  {
+   "env": "env-1",
+   "flow": "run-b",
+   "verdict": "TEST SETUP",
+   "seconds": 58
+  },
+  {
+   "env": "env-1",
+   "flow": "run-c",
+   "verdict": "PASS",
+   "seconds": 93
+  },
+  {
+   "env": "env-1",
+   "flow": "run-d",
+   "verdict": "PASS",
+   "seconds": 19
+  },
+  {
+   "env": "env-1",
+   "flow": "run-e",
+   "verdict": "TEST SETUP",
+   "seconds": 24
+  },
+  {
+   "env": "env-1",
+   "flow": "run-f",
+   "verdict": "PASS",
+   "seconds": 101
+  },
+  {
+   "env": "env-1",
+   "flow": "run-g",
+   "verdict": "TEST SETUP",
+   "seconds": 60
+  },
+  {
+   "env": "env-1",
+   "flow": "run-h",
+   "verdict": "TEST SETUP",
+   "seconds": 10
+  },
+  {
+   "env": "env-1",
+   "flow": "run-i",
+   "verdict": "PASS",
+   "seconds": 28
+  },
+  {
+   "env": "env-1",
+   "flow": "run-j",
+   "verdict": "PASS",
+   "seconds": 27
+  },
+  {
+   "env": "env-1",
+   "flow": "tidy",
+   "verdict": "PASS",
+   "seconds": 10
+  }
+ ]
+}
