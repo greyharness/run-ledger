@@ -1,0 +1,78 @@
+{
+ "time": "2026-12-24 11:01:12",
+ "minutes": 19.5,
+ "results": [
+  {
+   "env": "env-3",
+   "flow": "boot",
+   "verdict": "PASS",
+   "seconds": null
+  },
+  {
+   "env": "env-3",
+   "flow": "nav",
+   "verdict": "PASS",
+   "seconds": 515
+  },
+  {
+   "env": "env-3",
+   "flow": "run-a",
+   "verdict": "PASS",
+   "seconds": 89
+  },
+  {
+   "env": "env-3",
+   "flow": "run-b",
+   "verdict": "UNKNOWN EVENT",
+   "seconds": 94
+  },
+  {
+   "env": "env-3",
+   "flow": "run-c",
+   "verdict": "UNKNOWN EVENT",
+   "seconds": 14
+  },
+  {
+   "env": "env-3",
+   "flow": "run-d",
+   "verdict": "UNKNOWN EVENT",
+   "seconds": 14
+  },
+  {
+   "env": "env-3",
+   "flow": "run-e",
+   "verdict": "UNKNOWN EVENT",
+   "seconds": 13
+  },
+  {
+   "env": "env-3",
+   "flow": "run-f",
+   "verdict": "UNKNOWN EVENT",
+   "seconds": 13
+  },
+  {
+   "env": "env-3",
+   "flow": "run-g",
+   "verdict": "UNKNOWN EVENT",
+   "seconds": 14
+  },
+  {
+   "env": "env-3",
+   "flow": "run-h",
+   "verdict": "UNKNOWN EVENT",
+   "seconds": 14
+  },
+  {
+   "env": "env-3",
+   "flow": "run-j",
+   "verdict": "UNKNOWN EVENT",
+   "seconds": 14
+  },
+  {
+   "env": "env-3",
+   "flow": "tidy",
+   "verdict": "UNKNOWN",
+   "seconds": 10
+  }
+ ]
+}
