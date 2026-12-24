@@ -1,0 +1,78 @@
+{
+ "time": "2026-12-24 11:35:06",
+ "minutes": 12.3,
+ "results": [
+  {
+   "env": "env-3",
+   "flow": "boot",
+   "verdict": "PASS",
+   "seconds": null
+  },
+  {
+   "env": "env-3",
+   "flow": "nav",
+   "verdict": "PASS",
+   "seconds": 50
+  },
+  {
+   "env": "env-3",
+   "flow": "run-a",
+   "verdict": "PASS",
+   "seconds": 58
+  },
+  {
+   "env": "env-3",
+   "flow": "run-b",
+   "verdict": "PASS",
+   "seconds": 84
+  },
+  {
+   "env": "env-3",
+   "flow": "run-c",
+   "verdict": "PASS",
+   "seconds": 68
+  },
+  {
+   "env": "env-3",
+   "flow": "run-d",
+   "verdict": "PASS",
+   "seconds": 13
+  },
+  {
+   "env": "env-3",
+   "flow": "run-e",
+   "verdict": "PASS",
+   "seconds": 32
+  },
+  {
+   "env": "env-3",
+   "flow": "run-f",
+   "verdict": "PASS",
+   "seconds": 74
+  },
+  {
+   "env": "env-3",
+   "flow": "run-g",
+   "verdict": "PASS",
+   "seconds": 71
+  },
+  {
+   "env": "env-3",
+   "flow": "run-h",
+   "verdict": "PASS",
+   "seconds": 24
+  },
+  {
+   "env": "env-3",
+   "flow": "run-j",
+   "verdict": "PASS",
+   "seconds": 18
+  },
+  {
+   "env": "env-3",
+   "flow": "tidy",
+   "verdict": "PASS",
+   "seconds": 111
+  }
+ ]
+}
